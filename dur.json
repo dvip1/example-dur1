@@ -1,0 +1,9 @@
+{
+    "name": "project", 
+    "description": "this is description of the project" ,
+    "os-family": "Unix", 
+    "os_distro": "Ubuntu",
+    "architecture": "x86",
+    "script_type": "sh", 
+    "executable": "build/install.sh"
+}
