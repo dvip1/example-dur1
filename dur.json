@@ -1,9 +1,10 @@
 {
-    "name": "project", 
-    "description": "this is description of the project" ,
-    "os-family": "Unix", 
-    "os_distro": "Ubuntu",
-    "architecture": "x86",
-    "script_type": "sh", 
-    "executable": "build/install.sh"
+  "name": "project",
+  "version": "0.1.0",
+  "release": 1,
+  "description": "This is a sample description for the project.",
+  "source": "https://github.com/dvip1/example-dur1/archive/refs/tags/v1.0.0.tar.gz",
+  "executable": "build/install.sh",
+  "os_family": "Unix",
+  "os_distro": "any"
 }
